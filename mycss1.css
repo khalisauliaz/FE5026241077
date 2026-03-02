@@ -1,0 +1,32 @@
+        body{
+            background-color: #c8e5f3;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 12px;
+            text-align: justify;
+        }
+        #publish{
+            font-weight: bold;
+            font-size: 12px;
+        }
+        .Judulgambar{
+            text-align: center;
+        }
+        .Judulberita{
+            text-align: center;
+            color: rgb(148, 148, 225);
+            font-size: medium;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .Biartengah{
+            margin-top: 50px;
+            margin-bottom: 50px;
+            margin-right: 65px;
+            margin-left: 65px;
+        }
+        .Biarjudultengah{
+            margin-left: 50px;
+        }
+        .Framegambar{
+            border-radius: 25px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
